@@ -1,0 +1,33 @@
+{
+ "repo": "5300-national-audubon-society-apis-for-agents-by-agentpopulation",
+ "title": "National Audubon Society (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5306,
+ "unique_urls": 5306,
+ "services": 1,
+ "formats": {
+  "json": 5295,
+  "geojson": 11
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5306
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `National Audubon Society (ArcGIS Online)` (https://services1.arcgis.com/lDFzr3JyGEn5Eymu); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/National_Audubon_Society_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5306
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
